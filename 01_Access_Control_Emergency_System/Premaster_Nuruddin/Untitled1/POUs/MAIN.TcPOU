@@ -1,0 +1,34 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TcPlcObject Version="1.1.0.1" ProductVersion="3.1.4024.15">
+  <POU Name="MAIN" Id="{827ce52f-0481-4092-8b49-ac8f88329307}" SpecialFunc="None">
+    <Declaration><![CDATA[PROGRAM MAIN
+VAR
+	bBuildingOpen AT %I*:BOOL;
+	bEntryCard AT %I*:BOOL;
+	bExitCard AT %I*:BOOL;
+	bFireAlarm AT %I*:BOOL;
+	
+	bEntranceDoor AT %Q*:BOOL;
+	bExitDoor AT %Q*:BOOL;
+	bEmergencyDoor AT %Q*:BOOL;
+	
+	timerEntrance:TP;
+	timerExit:TP;
+END_VAR]]></Declaration>
+    <Implementation>
+      <ST><![CDATA[timerEntrance(IN :=(bBuildingOpen AND bEntryCard) AND NOT bFireAlarm, PT := T#5S);
+bEntranceDoor := timerEntrance.Q;
+
+timerExit(IN :=(bBuildingOpen AND bExitCard), PT := T#5S);
+bExitDoor := timerExit.Q OR bFireAlarm;
+bEmergencyDoor := bFireAlarm;]]></ST>
+    </Implementation>
+    <LineIds Name="MAIN">
+      <LineId Id="50" Count="0" />
+      <LineId Id="59" Count="0" />
+      <LineId Id="61" Count="1" />
+      <LineId Id="60" Count="0" />
+      <LineId Id="63" Count="0" />
+    </LineIds>
+  </POU>
+</TcPlcObject>

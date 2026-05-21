@@ -1,0 +1,16 @@
+# TwinCAT User Specific and Temporary Files
+*.suo
+*.user
+*.bak
+*.lock
+*~
+
+# TwinCAT Compile and Boot Folders
+_CompileInfo/
+_Libraries/
+_Boot/
+
+# Visual Studio / TwinCAT Target Build Outputs
+bin/
+obj/
+*.tpy

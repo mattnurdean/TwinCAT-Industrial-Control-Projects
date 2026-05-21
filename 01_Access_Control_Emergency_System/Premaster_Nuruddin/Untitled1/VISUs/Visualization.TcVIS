@@ -1,0 +1,521 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TcPlcObject Version="1.1.0.1" ProductVersion="3.1.4024.15">
+  <Visu Name="Visualization" Id="{22f628c6-daac-40af-aec6-bbb209dd8f96}">
+    <XmlArchive>
+      <Data>
+        <o xml:space="preserve" t="VisualObject">
+          <n n="LastVisuLanguageModelEntry" />
+          <v n="UniqueIdGenerator">"3"</v>
+          <o n="VisualElemList" t="VisualElemList">
+            <l n="VisualElementList" t="VisualElemCollection" cet="GenericVisualElem">
+              <o>
+                <a n="ConfiguredComplexInputs" et="ComplexInput" />
+                <l n="Elements" t="ArrayList" />
+                <n n="VisualElementDescription" />
+                <o n="VisualElemMemberList" t="VisualElemMemberList">
+                  <l n="VisualElemMemberList" t="VisualElemMemberCollection" cet="VisualElemMember">
+                    <o>
+                      <v n="Id">2812299069L</v>
+                      <v n="Value">4294967295U</v>
+                    </o>
+                    <o>
+                      <v n="Id">494569607L</v>
+                      <v n="Value">4278190080U</v>
+                    </o>
+                    <o>
+                      <v n="Id">3719097617L</v>
+                      <v n="Value">0</v>
+                    </o>
+                    <o>
+                      <v n="Id">1649127785L</v>
+                      <v n="Value">444</v>
+                    </o>
+                    <o>
+                      <v n="Id">357335551L</v>
+                      <v n="Value">110</v>
+                    </o>
+                    <o>
+                      <v n="Id">2422045748L</v>
+                      <v n="Value">70</v>
+                    </o>
+                    <o>
+                      <v n="Id">2134141914L</v>
+                      <v n="Value">70</v>
+                    </o>
+                    <o>
+                      <v n="Id">4062784938L</v>
+                      <v n="Value">"Element-Lamp-Lamp1-Yellow"</v>
+                    </o>
+                    <o>
+                      <v n="Id">493260384L</v>
+                      <v n="Value">4294967295U</v>
+                    </o>
+                    <o>
+                      <v n="Id">135947015L</v>
+                      <v n="Value">4278190080U</v>
+                    </o>
+                    <o>
+                      <v n="Id">2678395525L</v>
+                      <v n="Value">1U</v>
+                    </o>
+                    <o>
+                      <v n="Id">2340015797L</v>
+                      <v n="Value">"HCENTER"</v>
+                    </o>
+                    <o>
+                      <v n="Id">2565699834L</v>
+                      <v n="Value">"VCENTER"</v>
+                    </o>
+                    <o>
+                      <v n="Id">296037572L</v>
+                      <v n="Value">""</v>
+                    </o>
+                    <o>
+                      <v n="Id">390574330L</v>
+                      <v n="Value">""</v>
+                    </o>
+                    <o>
+                      <v n="Id">571893170L</v>
+                      <v n="Value">""</v>
+                    </o>
+                    <o>
+                      <v n="Id">743958181L</v>
+                      <v n="Value">"MAIN.bEntranceDoor"</v>
+                    </o>
+                    <o>
+                      <v n="Id">2597686782L</v>
+                      <v n="Value">false</v>
+                    </o>
+                  </l>
+                </o>
+                <v n="VisualElementName">"Lamp1"</v>
+                <v n="VisualElementTypeName">"VisuFbElemLamp"</v>
+                <v n="VisualElementIsRectangle">true</v>
+                <v n="VisualElementIdentifier">"GenElemInst_1"</v>
+                <n n="VisualElementOfflinePaintCommands" />
+                <n n="VisualElementFrameInformation" />
+                <d n="VisualElementInputActions" t="Hashtable" />
+                <v n="VisualElementIdentification">{1bbb4e9e-c1b6-4a85-a59e-aebb349b1f6f}</v>
+                <v n="VisualElementOwningObjectGuid">{22f628c6-daac-40af-aec6-bbb209dd8f96}</v>
+                <a n="LMGuids" et="Guid" />
+                <d n="SubElements" t="Hashtable" />
+                <v n="VisualElementId">0</v>
+                <l n="UserManagementAccessRights" t="ArrayList" />
+              </o>
+              <o>
+                <a n="ConfiguredComplexInputs" et="ComplexInput" />
+                <l n="Elements" t="ArrayList" />
+                <n n="VisualElementDescription" />
+                <o n="VisualElemMemberList" t="VisualElemMemberList">
+                  <l n="VisualElemMemberList" t="VisualElemMemberCollection" cet="VisualElemMember">
+                    <o>
+                      <v n="Id">2812299069L</v>
+                      <v n="Value">4294967295U</v>
+                    </o>
+                    <o>
+                      <v n="Id">494569607L</v>
+                      <v n="Value">4278190080U</v>
+                    </o>
+                    <o>
+                      <v n="Id">3719097617L</v>
+                      <v n="Value">0</v>
+                    </o>
+                    <o>
+                      <v n="Id">1649127785L</v>
+                      <v n="Value">559</v>
+                    </o>
+                    <o>
+                      <v n="Id">357335551L</v>
+                      <v n="Value">112</v>
+                    </o>
+                    <o>
+                      <v n="Id">2422045748L</v>
+                      <v n="Value">70</v>
+                    </o>
+                    <o>
+                      <v n="Id">2134141914L</v>
+                      <v n="Value">70</v>
+                    </o>
+                    <o>
+                      <v n="Id">4062784938L</v>
+                      <v n="Value">"Element-Lamp-Lamp1-Yellow"</v>
+                    </o>
+                    <o>
+                      <v n="Id">493260384L</v>
+                      <v n="Value">4294967295U</v>
+                    </o>
+                    <o>
+                      <v n="Id">135947015L</v>
+                      <v n="Value">4278190080U</v>
+                    </o>
+                    <o>
+                      <v n="Id">2678395525L</v>
+                      <v n="Value">1U</v>
+                    </o>
+                    <o>
+                      <v n="Id">2340015797L</v>
+                      <v n="Value">"HCENTER"</v>
+                    </o>
+                    <o>
+                      <v n="Id">2565699834L</v>
+                      <v n="Value">"VCENTER"</v>
+                    </o>
+                    <o>
+                      <v n="Id">296037572L</v>
+                      <v n="Value">""</v>
+                    </o>
+                    <o>
+                      <v n="Id">390574330L</v>
+                      <v n="Value">""</v>
+                    </o>
+                    <o>
+                      <v n="Id">571893170L</v>
+                      <v n="Value">""</v>
+                    </o>
+                    <o>
+                      <v n="Id">743958181L</v>
+                      <v n="Value">"MAIN.bExitDoor"</v>
+                    </o>
+                    <o>
+                      <v n="Id">2597686782L</v>
+                      <v n="Value">false</v>
+                    </o>
+                  </l>
+                </o>
+                <v n="VisualElementName">"Lamp1"</v>
+                <v n="VisualElementTypeName">"VisuFbElemLamp"</v>
+                <v n="VisualElementIsRectangle">true</v>
+                <v n="VisualElementIdentifier">"GenElemInst_2"</v>
+                <n n="VisualElementOfflinePaintCommands" />
+                <n n="VisualElementFrameInformation" />
+                <d n="VisualElementInputActions" t="Hashtable" />
+                <v n="VisualElementIdentification">{c64ba357-0698-4d15-9a52-140a3c5a8b84}</v>
+                <v n="VisualElementOwningObjectGuid">{22f628c6-daac-40af-aec6-bbb209dd8f96}</v>
+                <a n="LMGuids" et="Guid" />
+                <d n="SubElements" t="Hashtable" />
+                <v n="VisualElementId">1</v>
+                <l n="UserManagementAccessRights" t="ArrayList" />
+              </o>
+              <o>
+                <a n="ConfiguredComplexInputs" et="ComplexInput" />
+                <l n="Elements" t="ArrayList" />
+                <n n="VisualElementDescription" />
+                <o n="VisualElemMemberList" t="VisualElemMemberList">
+                  <l n="VisualElemMemberList" t="VisualElemMemberCollection" cet="VisualElemMember">
+                    <o>
+                      <v n="Id">2812299069L</v>
+                      <v n="Value">4294967295U</v>
+                    </o>
+                    <o>
+                      <v n="Id">494569607L</v>
+                      <v n="Value">4278190080U</v>
+                    </o>
+                    <o>
+                      <v n="Id">3719097617L</v>
+                      <v n="Value">0</v>
+                    </o>
+                    <o>
+                      <v n="Id">1649127785L</v>
+                      <v n="Value">682</v>
+                    </o>
+                    <o>
+                      <v n="Id">357335551L</v>
+                      <v n="Value">113</v>
+                    </o>
+                    <o>
+                      <v n="Id">2422045748L</v>
+                      <v n="Value">70</v>
+                    </o>
+                    <o>
+                      <v n="Id">2134141914L</v>
+                      <v n="Value">70</v>
+                    </o>
+                    <o>
+                      <v n="Id">4062784938L</v>
+                      <v n="Value">"Element-Lamp-Lamp1-Yellow"</v>
+                    </o>
+                    <o>
+                      <v n="Id">493260384L</v>
+                      <v n="Value">4294967295U</v>
+                    </o>
+                    <o>
+                      <v n="Id">135947015L</v>
+                      <v n="Value">4278190080U</v>
+                    </o>
+                    <o>
+                      <v n="Id">2678395525L</v>
+                      <v n="Value">1U</v>
+                    </o>
+                    <o>
+                      <v n="Id">2340015797L</v>
+                      <v n="Value">"HCENTER"</v>
+                    </o>
+                    <o>
+                      <v n="Id">2565699834L</v>
+                      <v n="Value">"VCENTER"</v>
+                    </o>
+                    <o>
+                      <v n="Id">296037572L</v>
+                      <v n="Value">""</v>
+                    </o>
+                    <o>
+                      <v n="Id">390574330L</v>
+                      <v n="Value">""</v>
+                    </o>
+                    <o>
+                      <v n="Id">571893170L</v>
+                      <v n="Value">""</v>
+                    </o>
+                    <o>
+                      <v n="Id">743958181L</v>
+                      <v n="Value">"MAIN.bEmergencyDoor"</v>
+                    </o>
+                    <o>
+                      <v n="Id">2597686782L</v>
+                      <v n="Value">false</v>
+                    </o>
+                  </l>
+                </o>
+                <v n="VisualElementName">"Lamp1"</v>
+                <v n="VisualElementTypeName">"VisuFbElemLamp"</v>
+                <v n="VisualElementIsRectangle">true</v>
+                <v n="VisualElementIdentifier">"GenElemInst_3"</v>
+                <n n="VisualElementOfflinePaintCommands" />
+                <n n="VisualElementFrameInformation" />
+                <d n="VisualElementInputActions" t="Hashtable" />
+                <v n="VisualElementIdentification">{637055cb-253b-407a-bbc7-b35b007f042b}</v>
+                <v n="VisualElementOwningObjectGuid">{22f628c6-daac-40af-aec6-bbb209dd8f96}</v>
+                <a n="LMGuids" et="Guid" />
+                <d n="SubElements" t="Hashtable" />
+                <v n="VisualElementId">2</v>
+                <l n="UserManagementAccessRights" t="ArrayList" />
+              </o>
+            </l>
+            <v n="BackgroundBitmapId">""</v>
+            <v n="BackgroundColor">16777215</v>
+            <o n="Background" t="BackgroundSettings">
+              <n n="BgGradient" />
+              <n n="BgNamedColor" />
+              <v n="BgBmpId">""</v>
+              <v n="BgUseBmp">false</v>
+              <v n="BgColor">false</v>
+              <v n="BgUseColor">16777215</v>
+              <v n="BgUseGradient">false</v>
+            </o>
+          </o>
+          <o n="GeneratedLMMDescriptions" t="GeneratedLanguageModelEntriesData">
+            <o n="GeneratedVisuFbDescription" t="GenericFbDescription">
+              <d n="FbMethods" t="CaseInsensitiveHashtable" ckt="String" cvt="Guid">
+                <v>ContainsPoint</v>
+                <v>60979c98-7024-4fd2-aa9c-1c5675b76852</v>
+                <v>Destruct</v>
+                <v>fa9fdc88-6318-4a0e-a127-2b8277be3103</v>
+                <v>ElementInfo</v>
+                <v>d3b2b89a-0082-402f-9164-a77e95b5fbd1</v>
+                <v>FB_Exit</v>
+                <v>d2e7e4b4-dfc3-4256-b94e-be4f37802052</v>
+                <v>FB_Reinit</v>
+                <v>18ed9563-680e-4bd5-a698-30dd88295b95</v>
+                <v>GetClientData</v>
+                <v>9230cd97-12ab-4b55-9586-e5c546dd9b3b</v>
+                <v>GetDialogInterface</v>
+                <v>3c71a27d-5395-491d-bbfb-bbeac11b7317</v>
+                <v>GetDialogInterfaceSize</v>
+                <v>4d312ec5-6727-4392-905c-d02eca820c55</v>
+                <v>GetElementArray</v>
+                <v>de4dc1fa-2407-4990-a582-bd3acb801e9f</v>
+                <v>GetElementIdArray</v>
+                <v>cee401a1-4fa2-410b-b648-69f45cfb25ff</v>
+                <v>GetInitializeVersion</v>
+                <v>1a0feb99-5fa6-4ba0-b031-5edc512f011f</v>
+                <v>GetInstance</v>
+                <v>987c2bb9-cef3-4204-881f-3aa68512865c</v>
+                <v>GetLocalUsergroup</v>
+                <v>fd026734-84ed-4469-b580-de85a0cca472</v>
+                <v>GetName</v>
+                <v>b5d0901a-9c08-4ad0-ade6-0deff2d88238</v>
+                <v>GetNamespace</v>
+                <v>34c0b7db-f6f5-4370-a729-4b80c098b194</v>
+                <v>GetResult</v>
+                <v>19c17fc8-bb21-4ff7-a94b-cb789ca925c2</v>
+                <v>GetSize</v>
+                <v>2ca49443-9302-4c4e-9ec7-9e4ad7962583</v>
+                <v>GetSurroundingRect</v>
+                <v>164e58ef-8980-471f-a98a-0116fa37e766</v>
+                <v>GetText</v>
+                <v>f642cbff-bb98-4f2f-9038-2caa4691bcb9</v>
+                <v>GetTextProperties</v>
+                <v>a43d14cc-f204-4f4c-bb03-4e13b6846588</v>
+                <v>GetTooltip</v>
+                <v>9df67d7e-f50b-44c3-8af0-36a503736ece</v>
+                <v>GetTranslator</v>
+                <v>841d8e7d-4c4d-4b16-a4b3-a0d0523d0487</v>
+                <v>GetUpdateRects</v>
+                <v>097617bb-16ce-4793-b339-1dfeed1d13c8</v>
+                <v>HandleInput</v>
+                <v>57670975-7859-46f4-868d-a8c71a2a1e14</v>
+                <v>HasInputAccess</v>
+                <v>1f47b057-1c59-4d51-8f6f-a10e116ce940</v>
+                <v>HasInputAccessIntern</v>
+                <v>c54948c6-26a6-4470-bbc4-3042a35a4e0c</v>
+                <v>HasVisibilityAccess</v>
+                <v>312701a5-d307-416d-aabc-8ff73094df15</v>
+                <v>HasVisibilityAccessIntern</v>
+                <v>28c362b7-8d56-443c-abdc-14227c4627bd</v>
+                <v>Initialize</v>
+                <v>7448ba36-efcf-4fc1-9514-70ddaa571df7</v>
+                <v>IsAntialiasingInactive</v>
+                <v>712b1b7a-b8bc-4cdf-8171-db5d7ec96c11</v>
+                <v>Paint</v>
+                <v>023dbb09-cbcb-4e4f-bf53-13962f979cef</v>
+                <v>SetClientData</v>
+                <v>7cde9710-ff7c-4efd-ab10-59e22ecea4d2</v>
+                <v>SetDialogInterface</v>
+                <v>5ce13aab-58c1-4f7d-bdd1-e9697244a4ad</v>
+                <v>SetResult</v>
+                <v>123de56d-4cb0-4053-bba2-fdbfdfa4a5c4</v>
+                <v>SetStaticState</v>
+                <v>6866fa0f-a868-49f7-886d-fe2f6eaa206a</v>
+                <v>SetVisuFlagsInternal</v>
+                <v>1312d5dd-6b8a-4883-8daa-1ac58d453c1d</v>
+                <v>Update</v>
+                <v>71af5c57-7829-42fe-b961-cb48f1f567d2</v>
+              </d>
+              <v n="FbName">"NotImportant"</v>
+              <v n="FbGuid">{22f628c6-daac-40af-aec6-bbb209dd8f96}</v>
+            </o>
+            <v n="GeneratedGlobalVisuVarsGuid">{d0d4c8bf-e7f2-46aa-a270-c4cb258f473e}</v>
+            <v n="GeneratedGlobalTheVisuVarlistGuid">{a0a1856e-a907-4c47-8661-4e2d84472d1d}</v>
+            <v n="GeneratedGlobalVisuConstants">{07d248b3-82b7-4ade-8d6e-bf82ab16cbd4}</v>
+            <d n="GeneratedAllElementsEntries" t="Hashtable" />
+            <o n="VisuRegDesc" t="GenericFbDescription">
+              <d n="FbMethods" t="CaseInsensitiveHashtable" ckt="String" cvt="Guid">
+                <v>FB_Exit</v>
+                <v>56e06658-3c39-4d2a-ae6a-ddd3251c44dd</v>
+                <v>FB_Init</v>
+                <v>c324e408-6c43-4122-92ab-e170a2e6117a</v>
+                <v>FB_Reinit</v>
+                <v>04b7e5d9-13bb-422f-9b39-d257adc7afff</v>
+              </d>
+              <v n="FbName">"NotImportant"</v>
+              <v n="FbGuid">{697d8fe6-01c4-4154-b5c7-b11e269b3c7e}</v>
+            </o>
+            <v n="VisuRegisterGvl">{32287664-da5b-49c7-b963-e0566f1d56ab}</v>
+            <n n="SettingsPou" />
+            <n n="MemManPou" />
+            <o n="InputsPou" t="GenericFbDescription">
+              <d n="FbMethods" t="CaseInsensitiveHashtable" ckt="String" cvt="Guid">
+                <v>abstrGetDefaultCursor</v>
+                <v>18a04d8d-d7ea-4f8c-9057-f2f030bac6db</v>
+                <v>ExecuteDialogClosed</v>
+                <v>846a8d9d-5c28-4fac-85e7-5d1bdf0722c6</v>
+                <v>ExecuteKeyDown</v>
+                <v>b90b295d-9aa9-41f1-bf4d-f55186bd23bf</v>
+                <v>ExecuteKeyUp</v>
+                <v>25ca9a20-0c79-4ce2-9ead-4e386dd5ae84</v>
+                <v>ExecuteLooseCapture</v>
+                <v>6108c5d6-7682-4240-8af1-c5af01db0840</v>
+                <v>ExecuteMouseClick</v>
+                <v>db5eacf5-ebe5-4d26-95e6-23465c219c7b</v>
+                <v>ExecuteMouseDblClick</v>
+                <v>ef36572a-12a0-42f0-83f9-6a29fd174db8</v>
+                <v>ExecuteMouseDown</v>
+                <v>99a1c1cb-81ba-46cc-9e60-a007836d98b1</v>
+                <v>ExecuteMouseEnter</v>
+                <v>6be9e3b5-fe5a-411c-b366-90a3750840b0</v>
+                <v>ExecuteMouseLeave</v>
+                <v>b9df0fae-4ff5-4d11-be49-b7ef65aad89c</v>
+                <v>ExecuteMouseMove</v>
+                <v>4e9637e8-027d-456e-984d-624eb2fb7730</v>
+                <v>ExecuteMouseUp</v>
+                <v>9a813918-8df8-4c0a-a7e8-7ae849da71e8</v>
+                <v>GetElementInfo</v>
+                <v>b272b627-2b3f-4835-9012-ebd6588ae886</v>
+                <v>Initialize</v>
+                <v>4a77509a-0ff7-4593-b1de-c5cc303dc6a8</v>
+              </d>
+              <v n="FbName">"NotImportant"</v>
+              <v n="FbGuid">{964bde30-7bcf-4dde-b38b-560ddb7dd783}</v>
+            </o>
+            <v n="DialogDut">{94095357-0022-4dfa-a1df-6ad4dc621fd6}</v>
+          </o>
+          <v n="LastUsedIdForIdentifier">3</v>
+          <o n="TextDocument" t="TextDocument">
+            <a n="TextLines" cet="TextLine">
+              <o>
+                <v n="Id">2L</v>
+                <n n="Tag" />
+                <v n="Text">"VAR_IN_OUT"</v>
+              </o>
+              <o>
+                <v n="Id">3L</v>
+                <n n="Tag" />
+                <v n="Text">"	"</v>
+              </o>
+              <o>
+                <v n="Id">1L</v>
+                <n n="Tag" />
+                <v n="Text">"END_VAR"</v>
+              </o>
+            </a>
+          </o>
+          <v n="GvlCreated">false</v>
+          <n n="LMEntry" />
+          <v n="ProfileCompatibilityId">4140216668L</v>
+          <v n="LMVerMinor">0</v>
+          <v n="LMVerMajor">1</v>
+          <o n="Hotkeys" t="HotkeyConfiguration">
+            <v n="IdMin">481037385728L</v>
+            <v n="IdMax">549755813887L</v>
+            <v n="Id">481037385728L</v>
+            <v n="IdMask">549754765312L</v>
+            <v n="IdStep">1048576L</v>
+            <l2 n="Inputs" />
+          </o>
+          <o n="VisuSizeManager" t="VisualObjectSizeManager">
+            <d2 n="Size" ckt="Int32" cvt="VisualObjectSize">
+              <v>0</v>
+              <o>
+                <v n="Width">752</v>
+                <v n="Height">183</v>
+              </o>
+              <v>1</v>
+              <o>
+                <v n="Width">752</v>
+                <v n="Height">183</v>
+              </o>
+            </d2>
+            <v n="Version">1</v>
+          </o>
+        </o>
+      </Data>
+      <TypeList>
+        <Type n="ArrayList">System.Collections.ArrayList</Type>
+        <Type n="BackgroundSettings">{1038f12c-dd4b-4f96-87a3-a350fe8f3552}</Type>
+        <Type n="Boolean">System.Boolean</Type>
+        <Type n="CaseInsensitiveHashtable">{7df88604-7ac5-4e36-91c4-55e4fdad3e68}</Type>
+        <Type n="ComplexInput">{1de566f6-72a7-494c-9353-9a418172c96e}</Type>
+        <Type n="GeneratedLanguageModelEntriesData">{703465dc-4679-4ff2-bcc3-c57d0a204da3}</Type>
+        <Type n="GenericFbDescription">{40d6dd8d-dfd0-493a-8e29-c9a35e1e6539}</Type>
+        <Type n="GenericVisualElem">{f86c2928-8614-4cca-824b-e819ac4d58c4}</Type>
+        <Type n="Guid">System.Guid</Type>
+        <Type n="Hashtable">System.Collections.Hashtable</Type>
+        <Type n="HotkeyConfiguration">{6b108d46-58af-4e41-a3f4-174d8f160cc4}</Type>
+        <Type n="Int32">System.Int32</Type>
+        <Type n="Int64">System.Int64</Type>
+        <Type n="String">System.String</Type>
+        <Type n="TextDocument">{f3878285-8e4f-490b-bb1b-9acbb7eb04db}</Type>
+        <Type n="TextLine">{a5de0b0b-1cb5-4913-ac21-9d70293ec00d}</Type>
+        <Type n="UInt32">System.UInt32</Type>
+        <Type n="VisualElemCollection">{ef9d0b20-c96e-48db-b361-2ded4063150e}</Type>
+        <Type n="VisualElemList">{f285c9a3-7019-446b-b98c-ccec3a0af8fa}</Type>
+        <Type n="VisualElemMember">{c694e3a2-5c0b-4177-ab35-cb06bd5a6a02}</Type>
+        <Type n="VisualElemMemberCollection">{a4b83bea-3742-489c-9fe8-d96d68dba7ab}</Type>
+        <Type n="VisualElemMemberList">{17e26cd1-bb9b-47fe-a3d5-18fcd63b9c96}</Type>
+        <Type n="VisualObject">{f18bec89-9fef-401d-9953-2f11739a6808}</Type>
+        <Type n="VisualObjectSize">{6ad3e88f-aee2-4766-a7ea-a8790037ef51}</Type>
+        <Type n="VisualObjectSizeManager">{5f612b0e-b404-455f-8177-27864e9f5332}</Type>
+      </TypeList>
+    </XmlArchive>
+  </Visu>
+</TcPlcObject>
